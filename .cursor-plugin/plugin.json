@@ -1,0 +1,23 @@
+{
+  "name": "homii",
+  "version": "1.0.0",
+  "description": "See your family's week from Homii, and add to it: calendar, dinners, shopping list, to-dos, chores, recipes and events.",
+  "author": {
+    "name": "Homii AI, Inc.",
+    "email": "support@gethomii.ai"
+  },
+  "homepage": "https://gethomii.ai/features/mcp",
+  "repository": "https://github.com/Homii-AI/homii-plugin",
+  "license": "MIT",
+  "keywords": [
+    "family",
+    "calendar",
+    "meal-plan",
+    "shopping-list",
+    "chores",
+    "to-do",
+    "recipes"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "./skills/"
+}
