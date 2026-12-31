@@ -6,7 +6,7 @@ it as you talk.
 
 ## What you need
 
-- A Homii account on a plan that includes connected assistants (Family Plus AI or Lifetime Supporter)
+- A Homii account on the Family Plus plan
 - Grok Bot
 
 ## Set it up
